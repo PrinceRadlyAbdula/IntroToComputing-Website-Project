@@ -1,0 +1,1501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Self-Made — Student Life & Dorm Planner</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Patrick Hand (for organic hand-drawn labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            lemon: '#FAF0CA',      /* 60% Primary Base */
+            rockblue: '#84B3CE',   /* 30% Secondary Panel */
+            rockdeep: '#244A61',   /* High-contrast deep blue for WCAG AA+ */
+            butter: '#FFF3B4',     /* 10% Accent */
+            ink: '#1E252B',        /* Crisp Charcoal Ink */
+            muted: '#4B5863',      /* Secondary Ink */
+            rule: '#D4C89E',       /* Hairline Border on Lemon */
+            bluerule: '#6999B5',   /* Hairline Border on Rock Blue */
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            hand: ['Patrick Hand', 'cursive'],
+          },
+          borderRadius: {
+            sharp: '3px',
+          }
+        }
+      }
+    };
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="min-h-screen flex flex-col selection:bg-butter selection:text-ink">
+
+  <!-- Independent Book-and-Hammer Loader (6-second fail-safe) -->
+  <div id="app-loader" role="status" aria-label="Loading Self-Made">
+    <svg width="64" height="64" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+      <path d="M10 46 C18 43, 26 44, 32 48 C38 44, 46 43, 54 46 L54 52 C46 49, 38 50, 32 54 C26 50, 18 49, 10 52 Z" fill="#FFF3B4" stroke="#1E252B" stroke-width="2.2" stroke-linejoin="round"/>
+      <line x1="32" y1="48" x2="32" y2="54" stroke="#1E252B" stroke-width="2"/>
+      <g class="loader-hammer">
+        <line x1="22" y1="40" x2="40" y2="22" stroke="#1E252B" stroke-width="3" stroke-linecap="round"/>
+        <path d="M34 17 L44 27 L47 24 L37 14 Z" fill="#84B3CE" stroke="#1E252B" stroke-width="2" stroke-linejoin="round"/>
+      </g>
+    </svg>
+    <p class="mt-3 text-xs font-medium tracking-wide uppercase text-ink">Setting up workspace…</p>
+  </div>
+
+  <!-- Minimal Top Brand Strip -->
+  <header class="w-full border-b border-rule bg-lemon px-4 sm:px-6 py-2.5 flex items-center justify-between">
+    <div class="flex items-center gap-2.5">
+      <img
+        src="data:image/jpeg;base64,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"
+        alt="Self-Made overwhelmed student mascot"
+        class="h-8 w-11 object-cover border border-ink rounded-sharp bg-rockblue shrink-0"
+      />
+      <span class="font-semibold text-sm sm:text-base tracking-tight text-ink">Self-Made</span>
+    </div>
+    <div class="flex items-center gap-2 sm:gap-3 text-xs">
+      <span id="save-status" class="text-muted hidden sm:inline" aria-live="polite">Ready</span>
+      <button id="btn-header-play-game" type="button" class="px-2.5 py-1 border border-ink rounded-sharp bg-butter hover:bg-rockblue text-ink font-semibold transition-colors flex items-center gap-1.5" title="Play Race to School endless runner">
+        <span aria-hidden="true">🏃</span>
+        <span>Race to School</span>
+      </button>
+      <button id="btn-replay-hero" type="button" class="px-2 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter text-ink font-medium transition-colors" title="Replay stick figure animation">
+        Replay intro
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="hero-section" class="w-full border-b border-ink bg-lemon">
+    <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-12">
+
+      <!-- Left / Center Stage: Stick Figure Animation -->
+      <div
+        id="hero-stage"
+        class="md:col-span-7 flex flex-col items-center justify-center px-3 pt-4 pb-3 sm:p-6 cursor-pointer select-none relative"
+        role="button"
+        tabindex="0"
+        aria-label="Stick figure animation stage. Tap or press Enter to skip to the final frame."
+      >
+        <div class="w-[74%] sm:w-[68%] md:w-[82%] max-w-[360px] mx-auto">
+          <svg
+            id="stickman-svg"
+            viewBox="0 0 320 330"
+            class="w-full h-auto overflow-visible"
+            aria-labelledby="stickman-title"
+          >
+            <title id="stickman-title">Hand-drawn student stick figure watching a phone fly in and crack on the floor, then catching a hammer, a book, a to-do list, and wearing a skillet on his head</title>
+
+            <line x1="28" y1="298" x2="292" y2="298" stroke="#1E252B" stroke-width="2" stroke-linecap="round" stroke-dasharray="180 6 45 5 30" />
+            <ellipse id="ground-shadow" cx="160" cy="302" rx="52" ry="4" fill="#D4C89E" />
+
+            <!-- Cracked Phone on the Floor (Clickable Prop for Race to School / Run!) -->
+            <g id="floor-phone-group" opacity="0" transform="translate(88, 293) rotate(-14)">
+              <g class="hero-prop" id="prop-phone" data-target="game" role="button" tabindex="0" aria-label="Cracked Phone: Open Race to School game">
+                <!-- Generous transparent tap/hover hit target -->
+                <rect x="-28" y="-24" width="56" height="44" fill="transparent" />
+                <!-- Phone Body -->
+                <rect x="-15" y="-9" width="30" height="17" rx="3" fill="#FAF0CA" stroke="#1E252B" stroke-width="2.2" />
+                <!-- Screen -->
+                <rect x="-10" y="-6.5" width="19" height="12" rx="1" fill="#84B3CE" stroke="#1E252B" stroke-width="1.4" />
+                <!-- Home button & speaker -->
+                <circle cx="11.5" cy="-0.5" r="1.3" fill="#1E252B" />
+                <line x1="-12.5" y1="-2.5" x2="-12.5" y2="1.5" stroke="#1E252B" stroke-width="1.4" stroke-linecap="round" />
+                <!-- Jagged Screen Cracks -->
+                <path d="M -8 -5 L -2 -1 L 3 -5 M -2 -1 L 1 4 L 7 2 M -4 3 L -2 -1" fill="none" stroke="#1E252B" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              </g>
+            </g>
+
+            <!-- Pop-up "crackkk" Comic Text when phone hits the floor -->
+            <g id="phone-crack-text" opacity="0" transform="translate(66, 268) rotate(-10)">
+              <rect x="-32" y="-15" width="64" height="21" rx="3" fill="#FFF3B4" stroke="#1E252B" stroke-width="1.8" />
+              <text x="0" y="0" text-anchor="middle" font-family="'Patrick Hand', cursive" font-size="16" font-weight="700" fill="#1E252B" letter-spacing="0.5">crackkk</text>
+              <line x1="16" y1="8" x2="23" y2="16" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+              <line x1="25" y1="4" x2="34" y2="9" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+            </g>
+
+            <g id="fig-rig" transform="translate(160, 296) rotate(0)">
+              <path id="fig-leg-l" class="sketch-line" stroke-width="3.4" d="M -4 -78 L -18 -38 L -24 0" />
+              <path id="fig-foot-l" class="sketch-line" stroke-width="3.4" d="M -24 0 L -36 1" />
+              <path id="fig-leg-r" class="sketch-line" stroke-width="3.4" d="M 4 -78 L 18 -38 L 24 0" />
+              <path id="fig-foot-r" class="sketch-line" stroke-width="3.4" d="M 24 0 L 36 1" />
+              <path id="fig-torso" class="sketch-line" stroke-width="3.6" d="M 0 -78 Q -2 -118 0 -158" />
+
+              <!-- Left Arm + Hammer -->
+              <g id="fig-arm-l-group">
+                <path id="fig-arm-l" class="sketch-line" stroke-width="3.3" d="M -2 -146 Q -24 -124 -36 -102" />
+                <g id="held-hammer" opacity="0" transform="translate(-38, -104) rotate(-28)">
+                  <g class="hero-prop" id="prop-hammer" data-target="room" role="button" tabindex="0" aria-label="Hammer: Open Room planner">
+                    <rect x="-22" y="-48" width="44" height="58" fill="transparent" />
+                    <path d="M 0 4 L 0 -36" stroke="#1E252B" stroke-width="4" stroke-linecap="round" />
+                    <path d="M 0 4 L 0 -36" stroke="#FFF3B4" stroke-width="1.5" stroke-linecap="round" />
+                    <path d="M -14 -42 L 12 -42 L 16 -37 L 12 -32 L -14 -32 C -17 -35 -17 -39 -14 -42 Z" fill="#84B3CE" stroke="#1E252B" stroke-width="2.4" stroke-linejoin="round" />
+                  </g>
+                </g>
+              </g>
+
+              <!-- Right Arm + Book -->
+              <g id="fig-arm-r-group">
+                <path id="fig-arm-r" class="sketch-line" stroke-width="3.3" d="M 2 -146 Q 24 -124 36 -102" />
+                <g id="held-book" opacity="0" transform="translate(38, -104) rotate(14)">
+                  <g class="hero-prop" id="prop-book" data-target="studies" role="button" tabindex="0" aria-label="Book: Open Studies section">
+                    <rect x="-20" y="-28" width="42" height="42" fill="transparent" />
+                    <rect x="-15" y="-22" width="32" height="24" rx="2" fill="#FFF3B4" stroke="#1E252B" stroke-width="2.4" />
+                    <path d="M -15 -22 L -15 2 L 17 2" fill="none" stroke="#1E252B" stroke-width="3" />
+                    <line x1="-9" y1="-15" x2="10" y2="-15" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+                    <line x1="-9" y1="-9" x2="6" y2="-9" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+                    <path d="M 6 2 L 6 9 L 9 6 L 12 9 L 12 2" fill="#84B3CE" stroke="#1E252B" stroke-width="1.6" stroke-linejoin="round" />
+                  </g>
+                </g>
+              </g>
+
+              <!-- Draped Checklist Sheets -->
+              <g id="draped-list" class="hero-prop" data-target="others" role="button" tabindex="0" aria-label="Paper list: Open Allowance and Checklist">
+                <rect x="-32" y="-152" width="64" height="68" fill="transparent" />
+                <g id="sheet-1" opacity="0" transform="translate(-14, -146) rotate(-14)">
+                  <path d="M -14 0 L 14 -2 L 16 28 L -12 30 Z" fill="#FFF3B4" stroke="#1E252B" stroke-width="2" stroke-linejoin="round" />
+                  <line x1="-8" y1="7" x2="8" y2="6" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                  <line x1="-8" y1="13" x2="9" y2="12" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                  <line x1="-7" y1="19" x2="5" y2="18" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                </g>
+
+                <g id="sheet-2" opacity="0" transform="translate(13, -142) rotate(12)">
+                  <path d="M -13 -2 L 15 0 L 13 30 L -15 28 Z" fill="#FAF0CA" stroke="#1E252B" stroke-width="2" stroke-linejoin="round" />
+                  <line x1="-8" y1="6" x2="9" y2="7" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                  <line x1="-8" y1="12" x2="7" y2="13" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                  <line x1="-8" y1="18" x2="10" y2="19" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                </g>
+
+                <g id="sheet-3" opacity="0" transform="translate(0, -124) rotate(-3)">
+                  <path d="M -15 0 L 15 0 L 14 34 L -14 34 Z" fill="#FFF3B4" stroke="#1E252B" stroke-width="2.1" stroke-linejoin="round" />
+                  <rect x="-10" y="6" width="4" height="4" fill="none" stroke="#1E252B" stroke-width="1.4" />
+                  <line x1="-3" y1="8" x2="9" y2="8" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                  <rect x="-10" y="14" width="4" height="4" fill="none" stroke="#1E252B" stroke-width="1.4" />
+                  <line x1="-3" y1="16" x2="8" y2="16" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                  <rect x="-10" y="22" width="4" height="4" fill="none" stroke="#1E252B" stroke-width="1.4" />
+                  <line x1="-3" y1="24" x2="10" y2="24" stroke="#1E252B" stroke-width="1.5" stroke-linecap="round" />
+                </g>
+              </g>
+
+              <!-- Head + Skillet Hat -->
+              <g id="fig-head" transform="translate(0, -186) rotate(0)">
+                <path d="M 0 -27 C 16 -27, 27 -15, 27 0 C 27 16, 15 27, 0 27 C -16 27, -27 15, -27 0 C -27 -16, -15 -27, 0 -27 Z" fill="#FAF0CA" stroke="#1E252B" stroke-width="3.4" />
+                <path d="M -6 -27 Q -2 -36 4 -27 Q 10 -34 12 -25" fill="none" stroke="#1E252B" stroke-width="2.6" stroke-linecap="round" />
+
+                <!-- Settled Skillet Hat on Head (Clickable Prop for Meals) -->
+                <g id="head-skillet" opacity="0" transform="translate(0, -28) rotate(-5)">
+                  <g class="hero-prop" id="prop-skillet" data-target="meals" role="button" tabindex="0" aria-label="Skillet: Open Dorm Meals section">
+                    <!-- Generous transparent tap/hover hit target -->
+                    <rect x="-32" y="-22" width="84" height="32" fill="transparent" />
+                    <!-- Skillet handle sticking out to the right -->
+                    <path d="M 20 -5 L 44 -10 L 45 -5 L 21 0 Z" fill="#FFF3B4" stroke="#1E252B" stroke-width="2.2" stroke-linejoin="round" />
+                    <circle cx="41" cy="-7.5" r="1.5" fill="#1E252B" />
+                    <!-- Upside-down skillet bowl resting on head -->
+                    <path d="M -22 -1 C -22 -12, 22 -12, 22 -1 L 25 2 L -25 2 Z" fill="#84B3CE" stroke="#1E252B" stroke-width="2.4" stroke-linejoin="round" />
+                    <!-- Subtle rim highlight -->
+                    <line x1="-15" y1="-5" x2="12" y2="-5" stroke="#FFF3B4" stroke-width="1.5" stroke-linecap="round" />
+                  </g>
+                </g>
+
+                <g id="expr-neutral">
+                  <circle cx="-9" cy="-4" r="2.4" fill="#1E252B" />
+                  <circle cx="9" cy="-4" r="2.4" fill="#1E252B" />
+                  <path d="M -6 10 Q 0 13 6 10" fill="none" stroke="#1E252B" stroke-width="2.4" stroke-linecap="round" />
+                </g>
+
+                <!-- Staring wide-eyed to the left / down as the phone flies in and drops -->
+                <g id="expr-stare" opacity="0">
+                  <circle cx="-9" cy="-4" r="4.6" fill="#FAF0CA" stroke="#1E252B" stroke-width="2" />
+                  <circle id="stare-pupil-l" cx="-11" cy="-4" r="1.8" fill="#1E252B" />
+                  <circle cx="9" cy="-4" r="4.6" fill="#FAF0CA" stroke="#1E252B" stroke-width="2" />
+                  <circle id="stare-pupil-r" cx="7" cy="-4" r="1.8" fill="#1E252B" />
+                  <ellipse cx="-1" cy="11" rx="3.8" ry="4.5" fill="none" stroke="#1E252B" stroke-width="2.1" />
+                </g>
+
+                <g id="expr-falling" opacity="0">
+                  <circle cx="-9" cy="-5" r="4.2" fill="#FAF0CA" stroke="#1E252B" stroke-width="2" />
+                  <circle cx="-9" cy="-5" r="1.4" fill="#1E252B" />
+                  <circle cx="9" cy="-5" r="4.2" fill="#FAF0CA" stroke="#1E252B" stroke-width="2" />
+                  <circle cx="9" cy="-5" r="1.4" fill="#1E252B" />
+                  <ellipse cx="0" cy="11" rx="5" ry="6" fill="none" stroke="#1E252B" stroke-width="2.2" />
+                </g>
+
+                <g id="expr-bonk" opacity="0">
+                  <path d="M -13 -8 L -6 -1 M -6 -8 L -13 -1" stroke="#1E252B" stroke-width="2.3" stroke-linecap="round" />
+                  <path d="M 6 -8 L 13 -1 M 13 -8 L 6 -1" stroke="#1E252B" stroke-width="2.3" stroke-linecap="round" />
+                  <path d="M -8 11 Q -4 7 0 11 Q 4 15 8 11" fill="none" stroke="#1E252B" stroke-width="2.2" stroke-linecap="round" />
+                </g>
+
+                <g id="expr-overwhelmed" opacity="0">
+                  <path d="M -14 -11 L -5 -7" stroke="#1E252B" stroke-width="2.2" stroke-linecap="round" />
+                  <path d="M 14 -11 L 5 -7" stroke="#1E252B" stroke-width="2.2" stroke-linecap="round" />
+                  <circle cx="-9" cy="-3" r="2.3" fill="#1E252B" />
+                  <circle cx="9" cy="-3" r="2.3" fill="#1E252B" />
+                  <path d="M -8 13 Q 0 6 8 13" fill="none" stroke="#1E252B" stroke-width="2.3" stroke-linecap="round" />
+                  <path d="M 21 -12 C 21 -12 25 -6 25 -3 C 25 -1 23 1 21 1 C 19 1 17 -1 17 -3 C 17 -6 21 -12 21 -12 Z" fill="#84B3CE" stroke="#1E252B" stroke-width="1.6" />
+                </g>
+
+                <g id="expr-ready" opacity="0">
+                  <path d="M -13 -11 Q -9 -14 -5 -11" fill="none" stroke="#1E252B" stroke-width="2" stroke-linecap="round" />
+                  <path d="M 5 -11 Q 9 -14 13 -11" fill="none" stroke="#1E252B" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="-9" cy="-4" r="2.5" fill="#1E252B" />
+                  <circle cx="9" cy="-4" r="2.5" fill="#1E252B" />
+                  <path d="M -8 8 Q 0 17 8 8" fill="none" stroke="#1E252B" stroke-width="2.5" stroke-linecap="round" />
+                </g>
+              </g>
+            </g>
+
+            <!-- FALLING / FLYING PROPS -->
+            <g id="falling-hammer" opacity="0" transform="translate(88, 20) rotate(-35)">
+              <path d="M 0 6 L 0 -34" stroke="#1E252B" stroke-width="4" stroke-linecap="round" />
+              <path d="M -14 -40 L 12 -40 L 16 -35 L 12 -30 L -14 -30 C -17 -33 -17 -37 -14 -40 Z" fill="#84B3CE" stroke="#1E252B" stroke-width="2.4" stroke-linejoin="round" />
+            </g>
+
+            <g id="falling-book" opacity="0" transform="translate(160, 10) rotate(6)">
+              <rect x="-16" y="-12" width="32" height="24" rx="2" fill="#FFF3B4" stroke="#1E252B" stroke-width="2.4" />
+              <line x1="-10" y1="-5" x2="10" y2="-5" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+              <line x1="-10" y1="1" x2="6" y2="1" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+              <g id="bonk-stars" opacity="0">
+                <line x1="-22" y1="-16" x2="-30" y2="-22" stroke="#1E252B" stroke-width="2" stroke-linecap="round" />
+                <line x1="22" y1="-16" x2="30" y2="-22" stroke="#1E252B" stroke-width="2" stroke-linecap="round" />
+                <line x1="0" y1="-20" x2="0" y2="-29" stroke="#1E252B" stroke-width="2" stroke-linecap="round" />
+              </g>
+            </g>
+
+            <g id="falling-sheet-1" opacity="0" transform="translate(135, 16) rotate(-18)">
+              <rect x="-13" y="-15" width="26" height="30" fill="#FFF3B4" stroke="#1E252B" stroke-width="2" />
+              <line x1="-8" y1="-7" x2="8" y2="-7" stroke="#1E252B" stroke-width="1.5" />
+              <line x1="-8" y1="0" x2="6" y2="0" stroke="#1E252B" stroke-width="1.5" />
+            </g>
+
+            <g id="falling-sheet-2" opacity="0" transform="translate(185, 16) rotate(22)">
+              <rect x="-13" y="-15" width="26" height="30" fill="#FAF0CA" stroke="#1E252B" stroke-width="2" />
+              <line x1="-8" y1="-7" x2="8" y2="-7" stroke="#1E252B" stroke-width="1.5" />
+              <line x1="-8" y1="0" x2="6" y2="0" stroke="#1E252B" stroke-width="1.5" />
+            </g>
+
+            <g id="falling-sheet-3" opacity="0" transform="translate(160, 14) rotate(-8)">
+              <rect x="-14" y="-16" width="28" height="32" fill="#FFF3B4" stroke="#1E252B" stroke-width="2" />
+              <line x1="-8" y1="-8" x2="8" y2="-8" stroke="#1E252B" stroke-width="1.5" />
+              <line x1="-8" y1="-1" x2="8" y2="-1" stroke="#1E252B" stroke-width="1.5" />
+              <line x1="-8" y1="6" x2="5" y2="6" stroke="#1E252B" stroke-width="1.5" />
+            </g>
+
+            <!-- Flying Phone (Enters from left toward face, drops to floor, and cracks!) -->
+            <g id="flying-phone" opacity="0" transform="translate(-30, 108) rotate(-25)">
+              <rect x="-14" y="-9" width="28" height="18" rx="3" fill="#FAF0CA" stroke="#1E252B" stroke-width="2.2" />
+              <rect x="-9" y="-6.5" width="18" height="13" rx="1" fill="#84B3CE" stroke="#1E252B" stroke-width="1.4" />
+              <circle cx="11.2" cy="0" r="1.3" fill="#1E252B" />
+              <!-- Motion speed lines -->
+              <line x1="-22" y1="-4" x2="-32" y2="-4" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+              <line x1="-20" y1="3" x2="-29" y2="3" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+            </g>
+
+            <!-- Flying Skillet (Enters from right, hits face, bounces upward, lands on head) -->
+            <g id="flying-skillet" opacity="0" transform="translate(340, 112) rotate(-15)">
+              <path d="M 20 -3 L 44 -3 L 44 3 L 20 3 Z" fill="#FFF3B4" stroke="#1E252B" stroke-width="2.2" stroke-linejoin="round" />
+              <path d="M -22 -2 L 22 -2 L 19 8 C 15 11, -15 11, -19 8 Z" fill="#84B3CE" stroke="#1E252B" stroke-width="2.4" stroke-linejoin="round" />
+              <!-- Impact lines on face bonk -->
+              <g id="skillet-bonk-lines" opacity="0">
+                <line x1="-26" y1="-10" x2="-35" y2="-16" stroke="#1E252B" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="-28" y1="2" x2="-38" y2="2" stroke="#1E252B" stroke-width="2.2" stroke-linecap="round" />
+                <line x1="-25" y1="13" x2="-34" y2="19" stroke="#1E252B" stroke-width="2.2" stroke-linecap="round" />
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <p id="stage-hint" class="text-[11px] text-muted mt-1 tracking-tight">
+          Tap anywhere on the sketch to skip
+        </p>
+      </div>
+
+      <!-- Right / Bottom Rock Blue Panel -->
+      <div class="md:col-span-5 bg-rockblue border-t md:border-t-0 md:border-l border-ink p-5 sm:p-7 flex flex-col justify-between">
+        <div>
+          <span class="inline-block px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wider bg-butter text-ink border border-ink rounded-sharp">
+            Student Survival Kit
+          </span>
+
+          <div
+            id="hero-message-box"
+            class="mt-4 p-4 rounded-sharp bg-rockdeep border border-ink transition-opacity duration-500 opacity-0"
+          >
+            <h1 class="text-2xl sm:text-3xl font-bold tracking-tight text-lemon leading-tight">
+              Overwhelmed? We got you.
+            </h1>
+            <p class="mt-2 text-sm text-butter leading-relaxed">
+              Plan your dorm layout, track study blocks, budget your allowance, cook simple dorm meals, or sprint to class—all offline in one place.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-6">
+          <p class="text-xs font-semibold uppercase tracking-wider text-ink mb-2">
+            Pick a tool or study break
+          </p>
+          <div role="tablist" aria-label="Workspace sections" class="grid grid-cols-3 sm:grid-cols-5 gap-1.5">
+            <button
+              type="button"
+              role="tab"
+              id="tab-room"
+              aria-selected="true"
+              aria-controls="panel-room"
+              data-tab="room"
+              class="hero-tab p-2 flex flex-col items-center justify-center gap-1 text-center"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 12l-8.5 8.5c-.83.83-2.17.83-3 0 0 0 0 0 0 0a2.12 2.12 0 0 1 0-3L12 9" />
+                <path d="M17.64 15L22 10.64" />
+                <path d="M20.91 11.7l-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91" />
+              </svg>
+              <span class="text-[11px] font-medium">Room</span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              id="tab-studies"
+              aria-selected="false"
+              aria-controls="panel-studies"
+              data-tab="studies"
+              class="hero-tab p-2 flex flex-col items-center justify-center gap-1 text-center"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+              </svg>
+              <span class="text-[11px] font-medium">Studies</span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              id="tab-others"
+              aria-selected="false"
+              aria-controls="panel-others"
+              data-tab="others"
+              class="hero-tab p-2 flex flex-col items-center justify-center gap-1 text-center"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="8" y1="6" x2="21" y2="6" />
+                <line x1="8" y1="12" x2="21" y2="12" />
+                <line x1="8" y1="18" x2="21" y2="18" />
+                <line x1="3" y1="6" x2="3.01" y2="6" />
+                <line x1="3" y1="12" x2="3.01" y2="12" />
+                <line x1="3" y1="18" x2="3.01" y2="18" />
+              </svg>
+              <span class="text-[11px] font-medium">Others</span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              id="tab-meals"
+              aria-selected="false"
+              aria-controls="panel-meals"
+              data-tab="meals"
+              class="hero-tab p-2 flex flex-col items-center justify-center gap-1 text-center"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 13h12a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3Z" />
+                <path d="M15 13h6" />
+                <path d="M7 9V7" />
+                <path d="M11 9V6" />
+              </svg>
+              <span class="text-[11px] font-medium">Meals</span>
+            </button>
+
+            <button
+              type="button"
+              role="tab"
+              id="tab-game"
+              aria-selected="false"
+              aria-controls="panel-game"
+              data-tab="game"
+              class="hero-tab p-2 flex flex-col items-center justify-center gap-1 text-center col-span-2 sm:col-span-1"
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="13" cy="4" r="2" />
+                <path d="M10 11l3-2 4 3" />
+                <path d="M7 15l4-4 2 5 4 4" />
+                <path d="M6 20l4-3" />
+              </svg>
+              <span class="text-[11px] font-medium">Run!</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN WORKSPACE PANELS -->
+  <main id="main-workspace" class="flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 py-6">
+
+    <!-- PANEL 1: ROOM (RoomSmith) -->
+    <section id="panel-room" role="tabpanel" aria-labelledby="tab-room" class="space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-rule pb-3">
+        <div>
+          <h2 class="text-lg font-bold text-ink">RoomSmith</h2>
+          <p class="text-xs text-muted">Arrange furniture to scale. Tap a piece to select, drag or use arrow keys to move.</p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <div class="inline-flex border border-ink rounded-sharp overflow-hidden" role="group" aria-label="Measurement unit">
+            <button type="button" id="unit-ft" class="px-2.5 py-1.5 font-semibold bg-butter text-ink">ft</button>
+            <button type="button" id="unit-m" class="px-2.5 py-1.5 font-medium bg-lemon text-ink border-l border-ink">m</button>
+          </div>
+
+          <button
+            type="button"
+            id="btn-snap-grid"
+            aria-pressed="true"
+            class="px-2.5 py-1.5 border border-ink rounded-sharp bg-butter text-ink font-semibold"
+          >
+            Snap: ON
+          </button>
+
+          <label class="flex items-center gap-1 border border-rule rounded-sharp px-2 py-1 bg-lemon">
+            <span class="text-muted">W:</span>
+            <input id="room-w" type="number" step="0.5" min="6" max="45" value="12" class="w-12 bg-transparent font-semibold text-ink focus:outline-none" aria-label="Room width" />
+          </label>
+
+          <label class="flex items-center gap-1 border border-rule rounded-sharp px-2 py-1 bg-lemon">
+            <span class="text-muted">L:</span>
+            <input id="room-l" type="number" step="0.5" min="6" max="45" value="10" class="w-12 bg-transparent font-semibold text-ink focus:outline-none" aria-label="Room length" />
+          </label>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Room presets">
+          <span class="text-muted mr-1">Presets:</span>
+          <button type="button" data-preset="dorm" class="preset-btn px-2.5 py-1 border border-ink rounded-sharp bg-butter font-semibold">Dorm (12×10)</button>
+          <button type="button" data-preset="studio" class="preset-btn px-2.5 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter">Studio (16×14)</button>
+          <button type="button" data-preset="shared" class="preset-btn px-2.5 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter">Shared (14×12)</button>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-1.5">
+          <span class="text-muted mr-1">Add:</span>
+          <button type="button" data-add-piece="bed" class="px-2.5 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter font-medium">+ Bed (₱4,500)</button>
+          <button type="button" data-add-piece="desk" class="px-2.5 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter font-medium">+ Desk (₱2,200)</button>
+          <button type="button" data-add-piece="wardrobe" class="px-2.5 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter font-medium">+ Closet (₱3,400)</button>
+          <button type="button" data-add-piece="chair" class="px-2.5 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter font-medium">+ Chair (₱950)</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+        <div class="border border-ink rounded-sharp bg-butter px-3 py-2 flex items-center justify-between">
+          <span class="font-medium text-muted">Placed Total</span>
+          <span id="room-placed-total" class="font-bold text-sm text-ink tabular-nums">₱0</span>
+        </div>
+        <div class="border border-rule rounded-sharp bg-lemon px-3 py-2 flex items-center justify-between">
+          <span class="font-medium text-muted">Pieces Placed</span>
+          <span id="room-piece-count" class="font-bold text-sm text-ink tabular-nums">0</span>
+        </div>
+        <div id="room-warning-box" class="border border-rule rounded-sharp bg-lemon px-3 py-2 flex items-center justify-between">
+          <span class="font-medium text-muted">Layout Status</span>
+          <span id="room-warning-text" class="font-semibold text-ink">No overlaps</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div class="lg:col-span-7 border border-ink rounded-sharp bg-lemon p-3 sm:p-4 overflow-hidden">
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-muted mb-2">
+            <span id="room-dim-label">12.0 ft × 10.0 ft (120.0 sq ft)</span>
+            <div class="flex items-center gap-1.5">
+              <button type="button" id="btn-rotate-piece" class="px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink disabled:opacity-40" disabled>Rotate 90°</button>
+              <button type="button" id="btn-duplicate-piece" class="px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink disabled:opacity-40" disabled>Duplicate</button>
+              <button type="button" id="btn-remove-piece" class="px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink disabled:opacity-40" disabled>Remove</button>
+            </div>
+          </div>
+
+          <div id="floorplan-wrapper" class="w-full flex items-center justify-center overflow-hidden">
+            <div
+              id="floorplan-canvas"
+              class="floorplan-grid relative border-2 border-ink rounded-sharp select-none"
+              style="width: 100%; max-width: 560px; aspect-ratio: 12 / 10;"
+              aria-label="Interactive floor plan"
+            ></div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-4">
+          <div id="selected-piece-panel" class="border border-ink rounded-sharp bg-lemon p-3.5 space-y-3">
+            <div class="flex items-center justify-between border-b border-rule pb-2">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-ink">Selected Piece</h3>
+              <span id="selected-piece-price" class="text-xs font-bold bg-butter border border-ink px-2 py-0.5 rounded-sharp tabular-nums">—</span>
+            </div>
+
+            <div id="selected-piece-empty" class="text-xs text-muted py-2">
+              Tap or focus any furniture item on the plan to resize, duplicate, or adjust its price.
+            </div>
+
+            <div id="selected-piece-controls" class="hidden space-y-2.5 text-xs">
+              <div class="flex items-center justify-between gap-2">
+                <label class="flex-1">
+                  <span class="block text-muted mb-1">Name</span>
+                  <input id="edit-piece-name" type="text" class="w-full px-2 py-1 border border-ink rounded-sharp bg-butter text-ink font-medium" />
+                </label>
+                <label class="w-28">
+                  <span class="block text-muted mb-1">Price (₱)</span>
+                  <input id="edit-piece-price" type="number" min="0" step="50" class="w-full px-2 py-1 border border-ink rounded-sharp bg-butter text-ink font-medium tabular-nums" />
+                </label>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2">
+                <label>
+                  <span class="block text-muted mb-1">Width (<span class="unit-symbol">ft</span>)</span>
+                  <input id="edit-piece-w" type="number" min="0.5" max="30" step="0.25" class="w-full px-2 py-1 border border-ink rounded-sharp bg-lemon text-ink font-semibold tabular-nums" />
+                </label>
+                <label>
+                  <span class="block text-muted mb-1">Length (<span class="unit-symbol">ft</span>)</span>
+                  <input id="edit-piece-h" type="number" min="0.5" max="30" step="0.25" class="w-full px-2 py-1 border border-ink rounded-sharp bg-lemon text-ink font-semibold tabular-nums" />
+                </label>
+              </div>
+
+              <div class="flex items-center justify-between pt-1">
+                <span class="text-muted">Color</span>
+                <div class="flex items-center gap-1.5" id="edit-color-swatches">
+                  <button type="button" data-swatch="#FFF3B4" class="w-6 h-6 rounded-sharp border border-ink" style="background:#FFF3B4" aria-label="Butter yellow"></button>
+                  <button type="button" data-swatch="#84B3CE" class="w-6 h-6 rounded-sharp border border-ink" style="background:#84B3CE" aria-label="Rock blue"></button>
+                  <button type="button" data-swatch="#FAF0CA" class="w-6 h-6 rounded-sharp border border-ink" style="background:#FAF0CA" aria-label="Lemon cream"></button>
+                  <button type="button" data-swatch="#D9B382" class="w-6 h-6 rounded-sharp border border-ink" style="background:#D9B382" aria-label="Warm wood"></button>
+                  <button type="button" data-swatch="#A7C4A0" class="w-6 h-6 rounded-sharp border border-ink" style="background:#A7C4A0" aria-label="Sage green"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form id="custom-piece-form" class="border border-ink rounded-sharp bg-lemon p-3.5 space-y-2.5 text-xs">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-ink border-b border-rule pb-2">
+              Custom Piece
+            </h3>
+
+            <div class="grid grid-cols-12 gap-2">
+              <label class="col-span-7">
+                <span class="block text-muted mb-1">Name</span>
+                <input id="custom-name" type="text" placeholder="e.g., Bookshelf" class="w-full px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none" required />
+              </label>
+              <label class="col-span-5">
+                <span class="block text-muted mb-1">Price (₱)</span>
+                <input id="custom-price" type="number" min="0" step="50" value="1200" class="w-full px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none tabular-nums" required />
+              </label>
+            </div>
+
+            <div class="grid grid-cols-3 gap-2 items-end">
+              <label>
+                <span class="block text-muted mb-1">W (<span class="unit-symbol">ft</span>)</span>
+                <input id="custom-w" type="number" min="0.5" max="30" step="0.25" value="2.5" class="w-full px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none tabular-nums" required />
+              </label>
+              <label>
+                <span class="block text-muted mb-1">L (<span class="unit-symbol">ft</span>)</span>
+                <input id="custom-h" type="number" min="0.5" max="30" step="0.25" value="1.5" class="w-full px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none tabular-nums" required />
+              </label>
+              <label>
+                <span class="block text-muted mb-1">Color</span>
+                <input id="custom-color" type="color" value="#FFF3B4" class="w-full h-[31px] px-1 py-0.5 border border-ink rounded-sharp bg-lemon cursor-pointer" />
+              </label>
+            </div>
+
+            <button type="submit" class="w-full py-2 font-semibold border border-ink rounded-sharp bg-butter hover:opacity-90 text-ink">
+              + Add Custom Piece to Room
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 2: STUDIES -->
+    <section id="panel-studies" role="tabpanel" aria-labelledby="tab-studies" class="hidden space-y-6">
+      <div class="border-b border-rule pb-3 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-lg font-bold text-ink">Studies</h2>
+          <p class="text-xs text-muted">Track courses, exam countdowns, study blocks, and focus sprints in one workspace.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span id="study-hours-badge" class="font-medium px-2.5 py-1 bg-lemon border border-ink rounded-sharp tabular-nums">0.0h logged</span>
+          <span id="study-progress-badge" class="font-semibold px-2.5 py-1 bg-butter border border-ink rounded-sharp tabular-nums">0 / 0 blocks done</span>
+        </div>
+      </div>
+
+      <!-- Focus Timer + Preset Durations + Session Counter -->
+      <div class="border border-ink rounded-sharp bg-rockblue p-4 flex flex-wrap items-center justify-between gap-4">
+        <div class="space-y-1">
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-semibold uppercase tracking-wider text-ink">Focus Timer</span>
+            <span id="timer-status-pill" class="px-1.5 py-0.5 text-[10px] font-semibold bg-butter border border-ink rounded-sharp text-ink">Ready</span>
+          </div>
+          <div id="timer-display" class="text-3xl font-bold tracking-tight text-ink tabular-nums">25:00</div>
+          <p id="timer-sessions-label" class="text-xs text-ink font-medium">Completed sprints today: 0</p>
+        </div>
+
+        <div class="flex flex-col sm:items-end gap-2">
+          <div class="flex items-center gap-1.5 text-xs" role="group" aria-label="Timer duration presets">
+            <button type="button" data-timer-mins="15" class="timer-preset-btn px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink font-medium">15m</button>
+            <button type="button" data-timer-mins="25" class="timer-preset-btn px-2 py-1 border border-ink rounded-sharp bg-butter text-ink font-semibold">25m</button>
+            <button type="button" data-timer-mins="50" class="timer-preset-btn px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink font-medium">50m</button>
+            <button type="button" data-timer-mins="5" class="timer-preset-btn px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink font-medium">5m Break</button>
+          </div>
+          <div class="flex items-center gap-2">
+            <button type="button" id="btn-timer-toggle" class="px-4 py-2 border border-ink rounded-sharp bg-butter text-ink text-xs font-semibold hover:opacity-90">
+              Start Sprint
+            </button>
+            <button type="button" id="btn-timer-reset" class="px-3 py-2 border border-ink rounded-sharp bg-lemon text-ink text-xs font-medium hover:bg-butter">
+              Reset
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Courses & Grade Targets + Exam/Milestone Timeline Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+        <div class="lg:col-span-6 border border-ink rounded-sharp bg-lemon p-4 space-y-3">
+          <div class="flex items-center justify-between border-b border-rule pb-2">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-ink">Courses &amp; Grade Targets</h3>
+            <span id="course-avg-label" class="text-xs font-semibold text-muted tabular-nums">Avg: —</span>
+          </div>
+
+          <form id="course-form" class="grid grid-cols-12 gap-1.5 text-xs">
+            <input
+              id="course-code"
+              type="text"
+              placeholder="Code (CS 102)"
+              class="col-span-4 px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+              required
+            />
+            <input
+              id="course-title"
+              type="text"
+              placeholder="Course name"
+              class="col-span-4 px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+              required
+            />
+            <input
+              id="course-target"
+              type="number"
+              min="50"
+              max="100"
+              step="0.5"
+              placeholder="Goal %"
+              value="90"
+              aria-label="Target grade percentage"
+              class="col-span-2 px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none tabular-nums"
+              required
+            />
+            <button type="submit" class="col-span-2 px-2 py-1.5 font-semibold border border-ink rounded-sharp bg-butter hover:opacity-90 text-ink">
+              + Add
+            </button>
+          </form>
+
+          <div id="course-list" class="divide-y divide-rule text-xs"></div>
+        </div>
+
+        <div class="lg:col-span-6 border border-ink rounded-sharp bg-lemon p-4 space-y-3">
+          <div class="flex items-center justify-between border-b border-rule pb-2">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-ink">Exams &amp; Milestones</h3>
+            <span id="exam-count-label" class="text-xs text-muted">0 upcoming</span>
+          </div>
+
+          <form id="exam-form" class="grid grid-cols-12 gap-1.5 text-xs">
+            <input
+              id="exam-course"
+              type="text"
+              placeholder="Course"
+              class="col-span-3 px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+              required
+            />
+            <input
+              id="exam-name"
+              type="text"
+              placeholder="Exam / Project title"
+              class="col-span-5 px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+              required
+            />
+            <input
+              id="exam-date"
+              type="date"
+              aria-label="Exam or milestone date"
+              class="col-span-2 px-1.5 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+              required
+            />
+            <button type="submit" class="col-span-2 px-2 py-1.5 font-semibold border border-ink rounded-sharp bg-butter hover:opacity-90 text-ink">
+              + Add
+            </button>
+          </form>
+
+          <div id="exam-list" class="divide-y divide-rule text-xs"></div>
+        </div>
+      </div>
+
+      <!-- Study Block Planner -->
+      <div class="border border-ink rounded-sharp bg-lemon p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-ink">Study Block Planner</h3>
+          <div class="flex items-center gap-1.5 text-xs" role="group" aria-label="Filter study blocks">
+            <button type="button" data-study-filter="all" class="study-filter-btn px-2 py-0.5 border border-ink rounded-sharp bg-butter font-semibold">All</button>
+            <button type="button" data-study-filter="pending" class="study-filter-btn px-2 py-0.5 border border-rule rounded-sharp bg-lemon hover:bg-butter">Pending</button>
+            <button type="button" data-study-filter="done" class="study-filter-btn px-2 py-0.5 border border-rule rounded-sharp bg-lemon hover:bg-butter">Done</button>
+          </div>
+        </div>
+
+        <form id="study-form" class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+          <input
+            id="study-subject"
+            type="text"
+            placeholder="Course (e.g., Math 101)"
+            class="sm:col-span-3 px-3 py-2 text-sm border border-ink rounded-sharp bg-lemon placeholder:text-muted focus:bg-butter focus:outline-none"
+            required
+          />
+          <input
+            id="study-task"
+            type="text"
+            placeholder="Study block goal (e.g., Solve 15 practice problems)"
+            class="sm:col-span-5 px-3 py-2 text-sm border border-ink rounded-sharp bg-lemon placeholder:text-muted focus:bg-butter focus:outline-none"
+            required
+          />
+          <select
+            id="study-duration"
+            aria-label="Estimated duration in hours"
+            class="sm:col-span-2 px-2 py-2 text-sm border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+          >
+            <option value="0.5">0.5 hr</option>
+            <option value="1" selected>1.0 hr</option>
+            <option value="1.5">1.5 hrs</option>
+            <option value="2">2.0 hrs</option>
+            <option value="3">3.0 hrs</option>
+          </select>
+          <input
+            id="study-due"
+            type="text"
+            placeholder="Day (e.g., Fri)"
+            class="sm:col-span-1 px-2 py-2 text-sm border border-ink rounded-sharp bg-lemon placeholder:text-muted focus:bg-butter focus:outline-none"
+          />
+          <button type="submit" class="sm:col-span-1 px-3 py-2 text-sm font-semibold border border-ink rounded-sharp bg-butter hover:opacity-90 text-ink">
+            Add
+          </button>
+        </form>
+
+        <div class="border-t border-ink divide-y divide-rule" id="study-list" role="list"></div>
+      </div>
+    </section>
+
+    <!-- PANEL 3: OTHERS (Allowance Ledger + Category Breakdown + RoomSmith Furniture Cost Sync + Dorm & Weekly Checklists) -->
+    <section id="panel-others" role="tabpanel" aria-labelledby="tab-others" class="hidden space-y-6">
+      <div class="border-b border-rule pb-3 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-lg font-bold text-ink">Allowance &amp; Checklists</h2>
+          <p class="text-xs text-muted">Manage weekly student spending, track category totals, and check off dorm &amp; weekly routines.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span id="others-room-sync-badge" class="px-2.5 py-1 border border-ink rounded-sharp bg-lemon text-ink font-medium tabular-nums">
+            Room Plan: ₱0
+          </span>
+          <span id="others-overall-progress" class="px-2.5 py-1 border border-ink rounded-sharp bg-butter text-ink font-semibold tabular-nums">
+            0 / 0 tasks ready
+          </span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Column: Weekly Allowance & Expense Ledger -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="border border-ink rounded-sharp bg-butter p-4 space-y-3">
+            <div class="flex items-start justify-between gap-2">
+              <div>
+                <span class="text-[11px] uppercase tracking-wider font-semibold text-muted">Remaining Weekly Allowance</span>
+                <div id="allowance-balance" class="text-3xl font-bold text-ink tabular-nums mt-0.5">₱2,500</div>
+              </div>
+              <button type="button" id="btn-set-budget" class="px-2.5 py-1 text-xs border border-ink rounded-sharp bg-lemon hover:bg-rockblue font-medium text-ink">
+                Edit Budget
+              </button>
+            </div>
+
+            <div class="space-y-1">
+              <div class="flex items-center justify-between text-[11px] text-muted tabular-nums">
+                <span id="allowance-spent-label">Spent: ₱0</span>
+                <span id="allowance-total-label">Budget: ₱2,500</span>
+              </div>
+              <div class="w-full h-2.5 bg-lemon border border-ink rounded-sharp overflow-hidden" role="progressbar" aria-label="Weekly budget usage" id="allowance-bar-wrap" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div id="allowance-bar-fill" class="h-full bg-rockdeep transition-all duration-200" style="width: 0%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div id="budget-editor" class="hidden border border-ink rounded-sharp bg-lemon p-3 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <div class="flex items-center gap-2">
+              <label for="budget-input" class="font-semibold text-ink">Weekly Allowance (₱):</label>
+              <input id="budget-input" type="number" min="0" step="50" value="2500" class="w-28 px-2 py-1 border border-ink rounded-sharp bg-butter font-semibold tabular-nums" />
+            </div>
+            <div class="flex items-center gap-1.5">
+              <button type="button" id="btn-save-budget" class="px-3 py-1 font-semibold border border-ink rounded-sharp bg-rockblue text-ink">Save</button>
+              <button type="button" id="btn-cancel-budget" class="px-2 py-1 border border-rule rounded-sharp bg-lemon text-muted hover:text-ink">Cancel</button>
+            </div>
+          </div>
+
+          <div class="border border-ink rounded-sharp bg-lemon p-3.5 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-2">
+              <h3 class="text-xs font-bold uppercase tracking-wider text-ink">Expense Ledger</h3>
+              <div class="flex flex-wrap items-center gap-1 text-[11px]" role="group" aria-label="Filter expenses by category">
+                <button type="button" data-exp-cat="all" class="exp-cat-btn px-2 py-0.5 border border-ink rounded-sharp bg-butter font-semibold">All</button>
+                <button type="button" data-exp-cat="Food" class="exp-cat-btn px-2 py-0.5 border border-rule rounded-sharp bg-lemon hover:bg-butter">Food</button>
+                <button type="button" data-exp-cat="School" class="exp-cat-btn px-2 py-0.5 border border-rule rounded-sharp bg-lemon hover:bg-butter">School</button>
+                <button type="button" data-exp-cat="Dorm" class="exp-cat-btn px-2 py-0.5 border border-rule rounded-sharp bg-lemon hover:bg-butter">Dorm</button>
+                <button type="button" data-exp-cat="Fare" class="exp-cat-btn px-2 py-0.5 border border-rule rounded-sharp bg-lemon hover:bg-butter">Fare</button>
+              </div>
+            </div>
+
+            <form id="expense-form" class="grid grid-cols-12 gap-1.5 text-xs">
+              <input
+                id="expense-label"
+                type="text"
+                placeholder="Item (e.g., Lunch, Jeepney)"
+                class="col-span-5 px-2.5 py-2 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+                required
+              />
+              <select
+                id="expense-category"
+                aria-label="Expense category"
+                class="col-span-3 px-1.5 py-2 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+              >
+                <option value="Food">Food</option>
+                <option value="School">School</option>
+                <option value="Dorm">Dorm</option>
+                <option value="Fare">Fare</option>
+              </select>
+              <input
+                id="expense-amount"
+                type="number"
+                min="1"
+                step="any"
+                placeholder="₱ Amt"
+                class="col-span-2 px-2 py-2 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none tabular-nums"
+                required
+              />
+              <button type="submit" class="col-span-2 py-2 font-semibold border border-ink rounded-sharp bg-butter hover:opacity-90 text-ink">
+                Log
+              </button>
+            </form>
+
+            <div id="expense-category-summary" class="grid grid-cols-4 gap-1.5 text-[11px] pt-1"></div>
+
+            <div id="expense-list" class="border-t border-ink divide-y divide-rule text-xs"></div>
+          </div>
+        </div>
+
+        <!-- Right Column: Categorized Checklists -->
+        <div class="lg:col-span-6 space-y-4">
+          <div class="border border-ink rounded-sharp bg-lemon p-4 space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-rule pb-2">
+              <div>
+                <h3 class="text-xs font-bold uppercase tracking-wider text-ink">Essentials &amp; Errands Checklist</h3>
+                <p id="checklist-count" class="text-[11px] text-muted mt-0.5">0 / 0 checked</p>
+              </div>
+              <div class="flex items-center gap-1.5 text-xs">
+                <button type="button" id="btn-clear-checked" class="px-2 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter text-muted hover:text-ink">
+                  Clear checked
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-1.5 text-xs" role="group" aria-label="Filter checklist group">
+              <button type="button" data-chk-group="all" class="chk-group-btn px-2.5 py-1 border border-ink rounded-sharp bg-butter font-semibold">All Items</button>
+              <button type="button" data-chk-group="Dorm Gear" class="chk-group-btn px-2.5 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter">Dorm Gear</button>
+              <button type="button" data-chk-group="Weekly Errands" class="chk-group-btn px-2.5 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter">Weekly Errands</button>
+            </div>
+
+            <form id="checklist-form" class="grid grid-cols-12 gap-1.5 text-xs">
+              <input
+                id="checklist-input"
+                type="text"
+                placeholder="Add item (e.g., Surge protector, Laundry)"
+                class="col-span-6 px-2.5 py-2 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+                required
+              />
+              <select
+                id="checklist-group"
+                aria-label="Checklist group"
+                class="col-span-4 px-2 py-2 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none"
+              >
+                <option value="Dorm Gear">Dorm Gear</option>
+                <option value="Weekly Errands">Weekly Errands</option>
+              </select>
+              <button type="submit" class="col-span-2 py-2 font-semibold border border-ink rounded-sharp bg-butter hover:opacity-90 text-ink">
+                Add
+              </button>
+            </form>
+
+            <div id="checklist-items" class="border-t border-ink divide-y divide-rule text-xs"></div>
+          </div>
+
+          <!-- RoomSmith Furniture Cost Bridge Card -->
+          <div class="border border-ink rounded-sharp bg-rockblue p-4 flex flex-wrap items-center justify-between gap-3">
+            <div class="space-y-0.5">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-ink">Dorm Setup Estimate (from RoomSmith)</span>
+              <div id="others-room-estimate-val" class="text-xl font-bold text-ink tabular-nums">₱0</div>
+              <p id="others-room-estimate-sub" class="text-xs text-ink">0 furniture pieces currently placed on your floor plan.</p>
+            </div>
+            <button type="button" id="btn-jump-room" class="px-3 py-2 border border-ink rounded-sharp bg-butter hover:opacity-90 text-xs font-semibold text-ink">
+              Open RoomSmith →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 4: DORM MEALS (Dorm Recipes, Cook Timer, Portion Scaling, Allowance & Checklist Integration) -->
+    <section id="panel-meals" role="tabpanel" aria-labelledby="tab-meals" class="hidden space-y-6">
+      <div class="border-b border-rule pb-3 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-lg font-bold text-ink">Dorm Meals</h2>
+          <p class="text-xs text-muted">Budget-friendly dorm recipes with appliance filters, cook timer, and one-tap grocery or budget sync.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <div class="inline-flex border border-ink rounded-sharp overflow-hidden" role="group" aria-label="Serving multiplier">
+            <button type="button" data-portion="1" class="portion-btn px-2.5 py-1 font-semibold bg-butter text-ink">1x Solo</button>
+            <button type="button" data-portion="2" class="portion-btn px-2.5 py-1 font-medium bg-lemon text-ink border-l border-ink">2x Share</button>
+          </div>
+          <span id="meals-count-badge" class="px-2.5 py-1 border border-ink rounded-sharp bg-butter text-ink font-semibold tabular-nums">
+            4 recipes
+          </span>
+        </div>
+      </div>
+
+      <!-- Cook / Simmer Timer + Dorm Safety Strip -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+        <div class="lg:col-span-7 border border-ink rounded-sharp bg-rockblue p-4 flex flex-wrap items-center justify-between gap-3">
+          <div class="space-y-0.5">
+            <div class="flex items-center gap-2">
+              <span class="text-[11px] font-semibold uppercase tracking-wider text-ink">Cook &amp; Simmer Timer</span>
+              <span id="cook-timer-pill" class="px-1.5 py-0.5 text-[10px] font-semibold bg-butter border border-ink rounded-sharp text-ink">Idle</span>
+            </div>
+            <div id="cook-timer-display" class="text-3xl font-bold tracking-tight text-ink tabular-nums">10:00</div>
+            <p id="cook-timer-label" class="text-xs text-ink">Set a quick timer so you don't burn food while reviewing.</p>
+          </div>
+
+          <div class="flex flex-col sm:items-end gap-2">
+            <div class="flex items-center gap-1.5 text-xs" role="group" aria-label="Cook timer presets">
+              <button type="button" data-cook-mins="5" class="cook-preset-btn px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink font-medium">5m</button>
+              <button type="button" data-cook-mins="10" class="cook-preset-btn px-2 py-1 border border-ink rounded-sharp bg-butter text-ink font-semibold">10m</button>
+              <button type="button" data-cook-mins="15" class="cook-preset-btn px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink font-medium">15m</button>
+              <button type="button" data-cook-mins="25" class="cook-preset-btn px-2 py-1 border border-ink rounded-sharp bg-lemon hover:bg-butter text-ink font-medium">25m</button>
+            </div>
+            <div class="flex items-center gap-2">
+              <button type="button" id="btn-cook-timer-toggle" class="px-3.5 py-1.5 border border-ink rounded-sharp bg-butter text-ink text-xs font-semibold hover:opacity-90">
+                Start Cook Timer
+              </button>
+              <button type="button" id="btn-cook-timer-reset" class="px-2.5 py-1.5 border border-ink rounded-sharp bg-lemon text-ink text-xs font-medium hover:bg-butter">
+                Reset
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 border border-ink rounded-sharp bg-butter p-4 flex flex-col justify-between space-y-2 text-xs">
+          <div class="flex items-center justify-between">
+            <span class="font-bold uppercase tracking-wider text-ink">Dorm Kitchen Rule</span>
+            <span id="meals-feedback-toast" class="text-[11px] font-semibold text-rockdeep" aria-live="polite"></span>
+          </div>
+          <p class="text-ink leading-relaxed">
+            Always wipe the outside of your rice cooker inner pot dry before heating, keep cords clear of water, and soak pots early for easy sink cleanup.
+          </p>
+          <div class="pt-1 flex items-center justify-between text-[11px] text-muted border-t border-rule">
+            <span>Connected to Allowance &amp; Errands</span>
+            <button type="button" id="btn-toggle-custom-meal" class="font-semibold text-ink underline">
+              + Add Custom Recipe
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collapsible Custom Dorm Recipe Form -->
+      <form id="custom-meal-form" class="hidden border border-ink rounded-sharp bg-lemon p-4 space-y-3 text-xs">
+        <div class="flex items-center justify-between border-b border-rule pb-2">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-ink">Add Your Own Dorm Recipe</h3>
+          <button type="button" id="btn-close-custom-meal" class="text-muted hover:text-ink underline">Close</button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-12 gap-2">
+          <label class="sm:col-span-5">
+            <span class="block text-muted mb-1">Meal Title</span>
+            <input id="meal-title-input" type="text" placeholder="e.g., Garlic Butter Sardines" class="w-full px-2.5 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none" required />
+          </label>
+          <label class="sm:col-span-3">
+            <span class="block text-muted mb-1">Appliance</span>
+            <select id="meal-appliance-input" class="w-full px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none">
+              <option value="Rice Cooker">Rice Cooker</option>
+              <option value="Multi-Cooker / Skillet">Multi-Cooker / Skillet</option>
+              <option value="Kettle / No-Stove">Kettle / No-Stove</option>
+            </select>
+          </label>
+          <label class="sm:col-span-2">
+            <span class="block text-muted mb-1">Time (mins)</span>
+            <input id="meal-mins-input" type="number" min="1" max="120" value="12" class="w-full px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none tabular-nums" required />
+          </label>
+          <label class="sm:col-span-2">
+            <span class="block text-muted mb-1">Est. Cost (₱)</span>
+            <input id="meal-cost-input" type="number" min="0" step="5" value="65" class="w-full px-2 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none tabular-nums" required />
+          </label>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <label>
+            <span class="block text-muted mb-1">Tools Needed (comma-separated)</span>
+            <input id="meal-tools-input" type="text" placeholder="e.g., Skillet, spatula, plate" class="w-full px-2.5 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none" required />
+          </label>
+          <label>
+            <span class="block text-muted mb-1">Ingredients (comma-separated)</span>
+            <input id="meal-ingredients-input" type="text" placeholder="e.g., 1 can sardines, 2 cloves garlic, rice" class="w-full px-2.5 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none" required />
+          </label>
+        </div>
+
+        <label class="block">
+          <span class="block text-muted mb-1">Step-by-Step Instructions (one step per line)</span>
+          <textarea id="meal-steps-input" rows="3" placeholder="1. Sauté minced garlic in a little oil.&#10;2. Add sardines and simmer for 3 minutes.&#10;3. Serve hot over steamed rice." class="w-full px-2.5 py-1.5 border border-ink rounded-sharp bg-lemon focus:bg-butter focus:outline-none" required></textarea>
+        </label>
+
+        <button type="submit" class="px-4 py-2 font-semibold border border-ink rounded-sharp bg-butter hover:opacity-90 text-ink">
+          Save Dorm Recipe
+        </button>
+      </form>
+
+      <!-- Appliance & Effort Filter Bar -->
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Filter dorm recipes by setup">
+          <span class="text-muted mr-1">Setup:</span>
+          <button type="button" data-meal-filter="all" class="meal-filter-btn px-2.5 py-1 border border-ink rounded-sharp bg-butter font-semibold">All Meals</button>
+          <button type="button" data-meal-filter="Rice Cooker" class="meal-filter-btn px-2.5 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter">Rice Cooker</button>
+          <button type="button" data-meal-filter="Multi-Cooker / Skillet" class="meal-filter-btn px-2.5 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter">Multi-Cooker / Skillet</button>
+          <button type="button" data-meal-filter="Kettle / No-Stove" class="meal-filter-btn px-2.5 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter">Kettle / No-Stove</button>
+          <button type="button" data-meal-filter="quick" class="meal-filter-btn px-2.5 py-1 border border-rule rounded-sharp bg-lemon hover:bg-butter">≤ 10 Min</button>
+        </div>
+      </div>
+
+      <!-- Recipe Cards Grid -->
+      <div id="meals-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- =========================================================================
+         PANEL 5: RACE TO SCHOOL — ENDLESS RUNNER MINI-GAME
+         ========================================================================= -->
+    <section id="panel-game" role="tabpanel" aria-labelledby="tab-game" class="hidden space-y-4">
+      <div class="border-b border-rule pb-3 flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <div class="flex items-center gap-2">
+            <h2 class="text-lg font-bold text-ink">Race to School</h2>
+            <span class="px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider bg-butter border border-ink rounded-sharp text-ink">Study Break Mini-Game</span>
+          </div>
+          <p class="text-xs text-muted">The bell is about to ring! Dodge city traffic, teachers, and flying skillets while collecting Rice Patil.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span id="rts-top-best-badge" class="px-2.5 py-1 border border-ink rounded-sharp bg-butter text-ink font-semibold tabular-nums">
+            Best: 0
+          </span>
+          <span id="rts-top-patil-badge" class="px-2.5 py-1 border border-ink rounded-sharp bg-lemon text-ink font-medium tabular-nums">
+            Banked Patil: 0
+          </span>
+        </div>
+      </div>
+
+      <!-- Interactive Game Stage -->
+      <div id="rts-game-wrapper">
+        <div id="rts-stage-container">
+          <!-- Main 3D-Perspective Hand-Drawn Canvas -->
+          <canvas id="rts-canvas" aria-label="Race to School endless runner game canvas"></canvas>
+
+          <!-- Sweet Messages Floating Toast Layer -->
+          <div id="rts-sweet-layer" aria-live="polite"></div>
+
+          <!-- Top In-Game HUD -->
+          <div id="rts-hud" class="hidden absolute top-2.5 left-2.5 right-2.5 z-10 flex flex-wrap items-start justify-between gap-2 pointer-events-none">
+            <!-- Left Stats Pill -->
+            <div class="flex flex-wrap items-center gap-1.5">
+              <div class="px-2.5 py-1 bg-lemon/95 border border-ink rounded-sharp text-xs font-bold text-ink tabular-nums">
+                Score: <span id="rts-hud-score">0</span>
+              </div>
+              <div class="px-2.5 py-1 bg-butter/95 border border-ink rounded-sharp text-xs font-bold text-ink tabular-nums flex items-center gap-1">
+                <span>🍙</span>
+                <span id="rts-hud-patil">0</span>
+              </div>
+              <div class="hidden sm:flex items-center gap-2 px-2.5 py-1 bg-lemon/95 border border-ink rounded-sharp text-[11px] font-medium text-ink tabular-nums">
+                <span><span id="rts-hud-dist">0</span>m</span>
+                <span class="text-rule">|</span>
+                <span id="rts-hud-time">00:00</span>
+              </div>
+            </div>
+
+            <!-- Right Active Power-Ups & Pause Button -->
+            <div class="flex items-center gap-2">
+              <div id="rts-hud-powerups" class="flex flex-wrap items-center gap-1"></div>
+              <button
+                type="button"
+                id="rts-btn-pause"
+                class="pointer-events-auto px-2.5 py-1 bg-butter hover:bg-rockblue border border-ink rounded-sharp text-xs font-bold text-ink"
+                aria-label="Pause Race to School"
+              >
+                ❚❚ Pause
+              </button>
+            </div>
+          </div>
+
+          <!-- SCREEN 1: START SCREEN -->
+          <div id="rts-screen-start" class="rts-overlay">
+            <div class="rts-card text-center space-y-3.5">
+              <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-rockblue border border-ink rounded-sharp text-[11px] font-semibold text-ink uppercase tracking-wider">
+                <span>7:58 AM • 2 Mins Before Bell</span>
+              </div>
+
+              <div>
+                <h3 class="font-hand text-3xl sm:text-4xl font-bold text-rockdeep leading-none">
+                  Race to School!
+                </h3>
+                <p class="text-xs text-muted mt-1.5 leading-relaxed">
+                  Sprint down the morning streets, dodge jeepneys, teachers, and flying skillets, and grab <strong class="text-ink">Rice Patil</strong> along the way!
+                </p>
+              </div>
+
+              <!-- Animated Stickman Preview SVG -->
+              <div class="w-32 h-24 mx-auto bg-butter border border-ink rounded-sharp flex items-center justify-center overflow-hidden">
+                <svg id="rts-preview-svg" width="110" height="86" viewBox="0 0 110 86" fill="none" aria-hidden="true">
+                  <line x1="12" y1="76" x2="98" y2="76" stroke="#1E252B" stroke-width="2" stroke-linecap="round" stroke-dasharray="30 5 18 4" />
+                  <g id="rts-preview-runner" transform="translate(55, 74)">
+                    <!-- Backpack -->
+                    <rect x="-15" y="-44" width="10" height="16" rx="2" fill="#84B3CE" stroke="#1E252B" stroke-width="2" />
+                    <!-- Legs -->
+                    <path id="rts-prev-leg1" d="M -2 -24 L -12 -10 L -18 0" stroke="#1E252B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                    <path id="rts-prev-leg2" d="M 2 -24 L 12 -12 L 18 -2" stroke="#1E252B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+                    <!-- Uniform Torso -->
+                    <path d="M -6 -46 L 6 -46 L 7 -24 L -7 -24 Z" fill="#FAF0CA" stroke="#1E252B" stroke-width="2.2" stroke-linejoin="round" />
+                    <path d="M 0 -46 L -2 -34 L 0 -31 L 2 -34 Z" fill="#244A61" />
+                    <!-- Arms -->
+                    <path id="rts-prev-arm1" d="M -6 -43 L -16 -32" stroke="#1E252B" stroke-width="2.4" stroke-linecap="round" />
+                    <path id="rts-prev-arm2" d="M 6 -43 L 16 -34" stroke="#1E252B" stroke-width="2.4" stroke-linecap="round" />
+                    <!-- Head -->
+                    <circle cx="0" cy="-57" r="10" fill="#FAF0CA" stroke="#1E252B" stroke-width="2.4" />
+                    <circle cx="3" cy="-58" r="1.4" fill="#1E252B" />
+                    <circle cx="8" cy="-58" r="1.4" fill="#1E252B" />
+                    <path d="M 3 -53 Q 6 -50 9 -53" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+                  </g>
+                </svg>
+              </div>
+
+              <!-- Controls Guide -->
+              <div class="grid grid-cols-2 gap-2 text-left text-[11px] bg-lemon border border-rule rounded-sharp p-2.5">
+                <div>
+                  <span class="font-bold text-ink block">Desktop Keys</span>
+                  <span class="text-muted">← / → or A / D: Switch Lanes</span><br />
+                  <span class="text-muted">↑ / W / Space: Jump</span><br />
+                  <span class="text-muted">↓ / S: Slide Under</span>
+                </div>
+                <div>
+                  <span class="font-bold text-ink block">Touch / Mobile</span>
+                  <span class="text-muted">Swipe Left / Right: Lanes</span><br />
+                  <span class="text-muted">Swipe Up: Jump High</span><br />
+                  <span class="text-muted">Swipe Down: Duck &amp; Slide</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-3 pt-1">
+                <div class="text-left">
+                  <span class="block text-[10px] uppercase tracking-wider text-muted font-semibold">High Score</span>
+                  <span id="rts-start-highscore" class="text-base font-bold text-rockdeep tabular-nums">0</span>
+                </div>
+                <button
+                  type="button"
+                  id="rts-btn-start"
+                  class="rts-btn flex-1 py-2.5 px-5 bg-rockdeep hover:bg-ink text-lemon text-sm tracking-wide"
+                >
+                  Start Running →
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SCREEN 2: PAUSE SCREEN -->
+          <div id="rts-screen-pause" class="rts-overlay rts-hidden">
+            <div class="rts-card text-center space-y-4 max-w-xs">
+              <div>
+                <span class="inline-block px-2 py-0.5 bg-butter border border-ink rounded-sharp text-[10px] font-bold uppercase tracking-wider text-ink">
+                  Catching Breath
+                </span>
+                <h3 class="font-hand text-3xl font-bold text-rockdeep mt-1">Game Paused</h3>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2 text-xs bg-butter border border-ink rounded-sharp p-2.5 tabular-nums">
+                <div>
+                  <span class="text-muted block text-[10px]">Current Score</span>
+                  <span id="rts-pause-score" class="font-bold text-ink text-sm">0</span>
+                </div>
+                <div>
+                  <span class="text-muted block text-[10px]">Rice Patil</span>
+                  <span id="rts-pause-patil" class="font-bold text-ink text-sm">0</span>
+                </div>
+              </div>
+
+              <div class="space-y-2">
+                <button type="button" id="rts-btn-resume" class="rts-btn w-full py-2 bg-rockdeep text-lemon text-xs">
+                  Resume Run
+                </button>
+                <button type="button" id="rts-btn-pause-restart" class="rts-btn w-full py-2 bg-butter text-ink text-xs">
+                  Restart Run
+                </button>
+                <button type="button" id="rts-btn-pause-menu" class="rts-btn w-full py-2 bg-lemon text-ink text-xs">
+                  Back to Start Screen
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- SCREEN 3: GAME OVER SCREEN -->
+          <div id="rts-screen-gameover" class="rts-overlay rts-hidden">
+            <div class="rts-card text-center space-y-3.5">
+              <div class="flex items-center justify-center gap-2">
+                <span id="rts-gameover-badge" class="px-2.5 py-0.5 bg-rockblue border border-ink rounded-sharp text-[11px] font-bold text-ink uppercase">
+                  Tardy Slip!
+                </span>
+                <span id="rts-new-best-pill" class="hidden px-2.5 py-0.5 bg-butter border border-ink rounded-sharp text-[11px] font-bold text-rockdeep uppercase">
+                  ★ New Personal Best!
+                </span>
+              </div>
+
+              <!-- Expressive Collision Reaction Illustration -->
+              <div class="w-28 h-20 mx-auto bg-butter border border-ink rounded-sharp flex items-center justify-center">
+                <svg width="96" height="72" viewBox="0 0 96 72" fill="none" aria-hidden="true">
+                  <line x1="10" y1="62" x2="86" y2="62" stroke="#1E252B" stroke-width="2" stroke-linecap="round" />
+                  <!-- Dizzy Stickman -->
+                  <path d="M 26 60 L 44 48 L 62 56" stroke="#1E252B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M 44 48 L 54 60" stroke="#1E252B" stroke-width="2.5" stroke-linecap="round" />
+                  <rect x="33" y="37" width="11" height="12" rx="2" fill="#84B3CE" stroke="#1E252B" stroke-width="2" />
+                  <circle cx="24" cy="46" r="10" fill="#FAF0CA" stroke="#1E252B" stroke-width="2.3" />
+                  <!-- Dizzy X eyes -->
+                  <path d="M 19 42 L 23 46 M 23 42 L 19 46" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M 25 42 L 29 46 M 29 42 L 25 46" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+                  <path d="M 21 51 Q 24 48 27 51" stroke="#1E252B" stroke-width="1.8" stroke-linecap="round" />
+                  <!-- Spinning dizzy stars -->
+                  <path d="M 16 28 L 20 32 M 20 28 L 16 32" stroke="#244A61" stroke-width="2" stroke-linecap="round" />
+                  <path d="M 32 25 L 36 29 M 36 25 L 32 29" stroke="#244A61" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </div>
+
+              <div>
+                <h3 class="font-hand text-3xl font-bold text-rockdeep leading-none" id="rts-gameover-reason">
+                  You tripped on the way to class!
+                </h3>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs bg-lemon border border-ink rounded-sharp p-2.5 tabular-nums">
+                <div class="bg-butter border border-rule rounded-sharp p-1.5">
+                  <span class="block text-[10px] text-muted">Final Score</span>
+                  <span id="rts-over-score" class="font-bold text-sm text-ink">0</span>
+                </div>
+                <div class="bg-butter border border-rule rounded-sharp p-1.5">
+                  <span class="block text-[10px] text-muted">Rice Patil</span>
+                  <span id="rts-over-patil" class="font-bold text-sm text-ink">0</span>
+                </div>
+                <div class="bg-butter border border-rule rounded-sharp p-1.5">
+                  <span class="block text-[10px] text-muted">Distance</span>
+                  <span id="rts-over-dist" class="font-bold text-sm text-ink">0m</span>
+                </div>
+                <div class="bg-butter border border-rule rounded-sharp p-1.5">
+                  <span class="block text-[10px] text-muted">Survived</span>
+                  <span id="rts-over-time" class="font-bold text-sm text-ink">00:00</span>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-2 pt-1">
+                <button type="button" id="rts-btn-over-menu" class="rts-btn py-2.5 px-3 bg-lemon text-ink text-xs">
+                  Menu
+                </button>
+                <button type="button" id="rts-btn-play-again" class="rts-btn flex-1 py-2.5 px-5 bg-rockdeep hover:bg-ink text-lemon text-sm">
+                  Play Again ↻
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Power-Up Legend Bar below Canvas -->
+        <div class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs">
+          <div class="border border-ink rounded-sharp bg-butter px-3 py-2 flex items-center gap-2.5">
+            <span class="text-lg shrink-0" aria-hidden="true">👛</span>
+            <div>
+              <span class="font-bold text-ink block">Allowance Magnet</span>
+              <span class="text-[11px] text-muted">Pulls nearby Rice Patil across all 3 lanes to you.</span>
+            </div>
+          </div>
+          <div class="border border-ink rounded-sharp bg-lemon px-3 py-2 flex items-center gap-2.5">
+            <span class="text-lg shrink-0" aria-hidden="true">🍱</span>
+            <div>
+              <span class="font-bold text-ink block">Good Food Shield</span>
+              <span class="text-[11px] text-muted">Full meal energy! Protects against 1 crash.</span>
+            </div>
+          </div>
+          <div class="border border-ink rounded-sharp bg-rockblue px-3 py-2 flex items-center gap-2.5">
+            <span class="text-lg shrink-0" aria-hidden="true">💌</span>
+            <div>
+              <span class="font-bold text-ink block">Sweet Messages</span>
+              <span class="text-[11px] text-ink">Encouraging note + temporary rush boost &amp; protection!</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="w-full border-t border-rule px-4 sm:px-6 py-4 text-xs text-muted flex flex-wrap items-center justify-between gap-2 mt-8">
+    <span>Self-Made — Local-first student workspace.</span>
+    <div class="flex items-center gap-3">
+      <button type="button" id="btn-reset-prompt" class="underline hover:text-ink">Reset saved data</button>
+      <div id="reset-confirm-bar" class="hidden inline-flex items-center gap-2 bg-butter border border-ink px-2 py-1 rounded-sharp text-ink">
+        <span>Erase all local data?</span>
+        <button type="button" id="btn-reset-yes" class="font-bold underline">Yes, erase</button>
+        <button type="button" id="btn-reset-no" class="underline text-muted">Cancel</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       ANIMATED RADIAL CYCLONE MENU (Orbital Quick-Jump Control)
+       ========================================================================= -->
+  <div id="cyclone-backdrop" aria-hidden="true"></div>
+
+  <nav id="cyclone-menu-root" aria-label="Quick tool orbital menu">
+    <!-- Subtle orbital ring visual guide -->
+    <div class="cyclone-orbit-ring" aria-hidden="true"></div>
+
+    <!-- Mobile two-tap helper hint -->
+    <div id="cyclone-mobile-hint" aria-live="polite">Tap a tool to open</div>
+
+    <!-- Action 1: Hammer (RoomSmith Floorplanner) -->
+    <button
+      type="button"
+      class="cyclone-action"
+      data-cyclone-target="room"
+      data-cyclone-title="RoomSmith"
+      style="--angle: -178deg; --radius: clamp(114px, 29vw, 140px); --delay: 0ms;"
+      aria-label="RoomSmith — Dorm floor planner"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M15 12l-8.5 8.5c-.83.83-2.17.83-3 0 0 0 0 0 0 0a2.12 2.12 0 0 1 0-3L12 9" />
+        <path d="M17.64 15L22 10.64" />
+        <path d="M20.91 11.7l-1.25-1.25c-.6-.6-.93-1.4-.93-2.25v-.86L16.01 4.6a5.56 5.56 0 0 0-3.94-1.64H9l.92.82A6.18 6.18 0 0 1 12 8.4v1.56l2 2h2.47l2.26 1.91" />
+      </svg>
+      <span class="cyclone-label">
+        RoomSmith
+        <span class="cyclone-label-sub">Dorm layout</span>
+      </span>
+    </button>
+
+    <!-- Action 2: Book (Studies & Focus) -->
+    <button
+      type="button"
+      class="cyclone-action"
+      data-cyclone-target="studies"
+      data-cyclone-title="Studies"
+      style="--angle: -157deg; --radius: clamp(114px, 29vw, 140px); --delay: 45ms;"
+      aria-label="Studies — Courses, exams, and focus timer"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
+        <line x1="9" y1="7" x2="15" y2="7" />
+        <line x1="9" y1="11" x2="13" y2="11" />
+      </svg>
+      <span class="cyclone-label">
+        Studies
+        <span class="cyclone-label-sub">Courses &amp; timer</span>
+      </span>
+    </button>
+
+    <!-- Action 3: Skillet (Dorm Meals) -->
+    <button
+      type="button"
+      class="cyclone-action"
+      data-cyclone-target="meals"
+      data-cyclone-title="Dorm Meals"
+      style="--angle: -136deg; --radius: clamp(114px, 29vw, 140px); --delay: 90ms;"
+      aria-label="Dorm Meals — Budget recipes and cook timer"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 12h13a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3Z" />
+        <path d="M15 12h7" />
+        <path d="M6 8V6" />
+        <path d="M10 8V5" />
+      </svg>
+      <span class="cyclone-label">
+        Dorm Meals
+        <span class="cyclone-label-sub">Quick recipes</span>
+      </span>
+    </button>
+
+    <!-- Action 4: Ledger (Allowance & Checklists) -->
+    <button
+      type="button"
+      class="cyclone-action"
+      data-cyclone-target="others"
+      data-cyclone-title="Ledger & Lists"
+      style="--angle: -115deg; --radius: clamp(114px, 29vw, 140px); --delay: 135ms;"
+      aria-label="Ledger and Lists — Allowance and checklists"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+        <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+      </svg>
+      <span class="cyclone-label">
+        Ledger &amp; Lists
+        <span class="cyclone-label-sub">Allowance &amp; gear</span>
+      </span>
+    </button>
+
+    <!-- Action 5: Runner (Race to School Mini-Game) -->
+    <button
+      type="button"
+      class="cyclone-action"
+      data-cyclone-target="game"
+      data-cyclone-title="Race to School"
+      style="--angle: -94deg; --radius: clamp(114px, 29vw, 140px); --delay: 180ms;"
+      aria-label="Race to School — Play endless runner game"
+    >
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="13" cy="4" r="2" />
+        <path d="M10 11l3-2 4 3" />
+        <path d="M7 15l4-4 2 5 4 4" />
+        <path d="M6 20l4-3" />
+      </svg>
+      <span class="cyclone-label">
+        Race to School
+        <span class="cyclone-label-sub">Study break game</span>
+      </span>
+    </button>
+
+    <!-- Central Floating Action Button (FAB) -->
+    <button
+      type="button"
+      id="cyclone-fab"
+      aria-expanded="false"
+      aria-haspopup="true"
+      aria-controls="cyclone-menu-root"
+      aria-label="Open quick tool cyclone menu"
+    >
+      <svg class="cyclone-fab-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="12" y1="5" x2="12" y2="19" />
+        <line x1="5" y1="12" x2="19" y2="12" />
+      </svg>
+    </button>
+  </nav>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
