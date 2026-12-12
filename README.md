@@ -1,2 +1,2 @@
-# IntroToComputingFinalWebsite
+# IntroToComputing-Website-Project
 My project
